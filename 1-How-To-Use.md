@@ -2,6 +2,6 @@ Download the Postman API Collection [here](https://minhaskamal.github.io/DownGit
 
 ## Table of Contents
 
-- [1.1 Authentication](https://github.com/JSCustom/laravel-chargify/wiki/3.1-Customers)
+- [1.1 Authentication](https://github.com/jeddsaliba/laravel-translation-service/wiki/1.1-Authentication)
 - [1.2 Locale](https://github.com/JSCustom/laravel-chargify/wiki/3.2-Product-Families)
 - [1.3 Translations](https://github.com/JSCustom/laravel-chargify/wiki/3.3-Products)
