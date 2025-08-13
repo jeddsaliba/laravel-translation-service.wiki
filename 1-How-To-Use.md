@@ -4,4 +4,4 @@ Download the Postman API Collection [here](https://github.com/jeddsaliba/laravel
 
 - [1.1 Authentication](https://github.com/jeddsaliba/laravel-translation-service/wiki/1.1-Authentication)
 - [1.2 Locale](https://github.com/jeddsaliba/laravel-translation-service/wiki/1.2-Locale)
-- [1.3 Translations](https://github.com/JSCustom/laravel-chargify/wiki/3.3-Products)
+- [1.3 Translations](https://github.com/jeddsaliba/laravel-translation-service/wiki/1.3-Translations)
